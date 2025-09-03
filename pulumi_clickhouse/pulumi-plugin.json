@@ -1,0 +1,10 @@
+{
+  "resource": true,
+  "name": "terraform-provider",
+  "version": "0.11.0",
+  "parameterization": {
+    "name": "clickhouse",
+    "version": "3.5.2",
+    "value": "eyJyZW1vdGUiOnsidXJsIjoicmVnaXN0cnkub3BlbnRvZnUub3JnL2NsaWNraG91c2UvY2xpY2tob3VzZSIsInZlcnNpb24iOiIzLjUuMiJ9fQ=="
+  }
+}
